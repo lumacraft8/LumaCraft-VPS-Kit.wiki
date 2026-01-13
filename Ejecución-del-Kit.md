@@ -1,1 +1,0 @@
-Una vez instalado, simplemente escribe:  l-kit
